@@ -1,0 +1,230 @@
+{
+  "country": "vietnam",
+  "site_name": "IVY moda",
+  "site_slug": "ivy_moda",
+  "date": "2026-12-04",
+  "ok_count": 14,
+  "failed_count": 6,
+  "images": [
+    {
+      "url": "https://www.facebook.com/tr?id=482995589839414&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://www.facebook.com/tr?id=404613343232744&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://pubcdn.ivymoda.com/ivy2/images/logo.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:206x66"
+    },
+    {
+      "url": "https://cotton4u.vn/files/news/2026/11/30/52d382d25d22f15385e738886ee75830.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_001.jpg",
+      "width": 1600,
+      "height": 650,
+      "bytes": 108790,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/news/2026/12/02/f6df87e6d2607e1b492e130422de9428.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_002.jpg",
+      "width": 1600,
+      "height": 650,
+      "bytes": 135275,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/news/2026/11/05/98bb25495aded9e5db7210edb0a245a1.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_003.jpg",
+      "width": 1600,
+      "height": 650,
+      "bytes": 88170,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2026/01/20/7981c8a74930541074b6c35186f4a0c5.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_004.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 49268,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2026/01/20/84b9f6767e06ee5b98621c739f46b1c1.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_005.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 69390,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/ivy2/images/color/049.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:50x50"
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2026/10/23/81faa7573328b777e7c949d82d6f888c.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_006.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 32508,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2026/10/23/cf32943565b04088209887535461331f.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_007.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 35323,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/ivy2/images/color/064.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:50x50"
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2026/10/23/34af46debe7716983dd414e9b9d67f21.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_008.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 44861,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2026/10/23/c84b0162966c7c6fa4cbf8d3c48c2aa9.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_009.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 38930,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2023/12/01/48e97b30e674aecf5075cfcc1995b0d4.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_010.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 25498,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2023/12/01/0f645b7526da387ec297818ad7f7da01.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_011.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 23809,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2023/10/23/0a237b8f814fd4ccf0deb6ec2747cb81.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_012.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 29365,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2023/10/23/33743631855ace71b879a0445a1289aa.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_013.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 30821,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://cotton4u.vn/ivy2/images/color/001.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:50x50"
+    },
+    {
+      "url": "https://cotton4u.vn/files/product/thumab/400/2023/12/19/8046538b51f658a3c21ece34d7390e67.webp",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-04/vietnam/ivy_moda/product_014.jpg",
+      "width": 400,
+      "height": 600,
+      "bytes": 21151,
+      "format": "JPEG",
+      "reason": null
+    }
+  ]
+}
