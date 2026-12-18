@@ -1,0 +1,54 @@
+{
+  "country": "vietnam",
+  "site_name": "Shopee Vietnam",
+  "site_slug": "shopee_vietnam",
+  "date": "2026-12-18",
+  "ok_count": 1,
+  "failed_count": 3,
+  "images": [
+    {
+      "url": "https://www.facebook.com/tr?id=1457130904612161&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=a5c3425f-a7c5-4b8c-b411-7852a0c4e195&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=38b943ed-a529-4d2b-8e4d-753c51dc635d&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.vn%2F&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797552130828-98043195&tw_session_start=1&twpid=tw.1797552130828.652952715480825488&txn_id=reyje&type=javascript&version=2.4.14",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=a5c3425f-a7c5-4b8c-b411-7852a0c4e195&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=38b943ed-a529-4d2b-8e4d-753c51dc635d&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.vn%2F&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797552130828-98043195&tw_session_start=1&twpid=tw.1797552130828.652952715480825488&txn_id=reyje&type=javascript&version=2.4.14",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/homepagefe/42ba6075c82a85ab.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-18/vietnam/shopee_vietnam/product_001.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 33003,
+      "format": "JPEG",
+      "reason": null
+    }
+  ]
+}

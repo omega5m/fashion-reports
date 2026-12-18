@@ -1,0 +1,65 @@
+{
+  "country": "thailand",
+  "site_name": "Shopee Thailand Fashion",
+  "site_slug": "shopee_thailand_fashion",
+  "date": "2026-12-18",
+  "ok_count": 2,
+  "failed_count": 3,
+  "images": [
+    {
+      "url": "https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/assets/1c8bdaaf45e1fd48.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-18/thailand/shopee_thailand_fashion/product_001.jpg",
+      "width": 470,
+      "height": 240,
+      "bytes": 17069,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://www.facebook.com/tr?id=905703166183408&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=b71d0922-3578-44b2-8440-5e9035d0d1de&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b86e43b9-0113-4f77-a58b-c1ccd6633383&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.th%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797552276462-227087401&tw_session_start=1&twpid=tw.1797552276462.907099326232355885&txn_id=rhe8r&type=javascript&version=2.4.14",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=b71d0922-3578-44b2-8440-5e9035d0d1de&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b86e43b9-0113-4f77-a58b-c1ccd6633383&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.th%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797552276462-227087401&tw_session_start=1&twpid=tw.1797552276462.907099326232355885&txn_id=rhe8r&type=javascript&version=2.4.14",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/homepagefe/42ba6075c82a85ab.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-18/thailand/shopee_thailand_fashion/product_002.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 33003,
+      "format": "JPEG",
+      "reason": null
+    }
+  ]
+}
