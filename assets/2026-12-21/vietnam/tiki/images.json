@@ -1,0 +1,230 @@
+{
+  "country": "vietnam",
+  "site_name": "Tiki",
+  "site_slug": "tiki",
+  "date": "2026-12-21",
+  "ok_count": 7,
+  "failed_count": 13,
+  "images": [
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/0e/07/78/ee828743c9afa9792cf20d75995e134e.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:141x61"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/33/d0/37/6fef2e788f00a16dc7d5a1dfc5d0e97a.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:96x96"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/32/56/db/d919a4fea46f498b5f4708986d82009d.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:96x96"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/07/d5/94/d7b6a3bd7d57d37ef6e437aa0de4821b.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:80x80"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/51/e2/92/8ca7e2cc5ede8c09e34d1beb50267f4f.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:96x96"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/88/5c/9d/f5ee506836792eb7775e527ef8350a44.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:80x80"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/96/76/a3/16324a16c76ee4f507d5777608dab831.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:60x61"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/11/09/ec/456a2a8c308c2de089a34bbfef1c757b.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:40x41"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/0b/f2/19/c03ae8f46956eca66845fb9aaadeca1e.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:60x61"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/3a/f4/7d/86ca29927e9b360dcec43dccb85d2061.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:60x61"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/87/98/77/fc33e3d472fc4ce4bae8c835784b707a.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:40x41"
+    },
+    {
+      "url": "https://salt.tikicdn.com/ts/upload/6a/81/06/0675ef5512c275a594d5ec1d58c37861.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:60x61"
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/80x80/ts/sieve/27/c3/6b/dcc3c475c1a7396e64addfa75b98c982.png",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:80x80"
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/100x100/ts/upload/1e/27/a7/e2c0e40b6dc45a3b5b0a8e59e2536f23.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_001.jpg",
+      "width": 100,
+      "height": 100,
+      "bytes": 2504,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/100x100/ts/upload/4d/a3/cb/c86b6e4f17138195c026437458029d67.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_002.jpg",
+      "width": 100,
+      "height": 100,
+      "bytes": 2944,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/100x100/ts/tmp/6f/4e/41/93f72f323d5b42207ab851dfa39d44fb.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_003.jpg",
+      "width": 100,
+      "height": 100,
+      "bytes": 3657,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/100x100/ts/upload/08/2f/14/fd9d34a8f9c4a76902649d04ccd9bbc5.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_004.jpg",
+      "width": 100,
+      "height": 100,
+      "bytes": 2208,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/w750/ts/tikimsp/34/d8/97/58b387a7248b9b6274b9dc6d29b68b03.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_005.jpg",
+      "width": 750,
+      "height": 422,
+      "bytes": 72085,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/w750/ts/tikimsp/ca/1c/e6/0d29e931dca921e03df48c9f55bfb07e.jpg",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_006.jpg",
+      "width": 750,
+      "height": 422,
+      "bytes": 119509,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://salt.tikicdn.com/cache/w750/ts/tikimsp/19/b1/94/9e5c4a8b070cb2546f4eced9744129dd.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-21/vietnam/tiki/product_007.jpg",
+      "width": 750,
+      "height": 422,
+      "bytes": 58708,
+      "format": "JPEG",
+      "reason": null
+    }
+  ]
+}
