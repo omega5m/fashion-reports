@@ -1,0 +1,65 @@
+{
+  "country": "vietnam",
+  "site_name": "Shopee Vietnam",
+  "site_slug": "shopee_vietnam",
+  "date": "2026-12-28",
+  "ok_count": 0,
+  "failed_count": 5,
+  "images": [
+    {
+      "url": "https://www.facebook.com/tr?id=1457130904612161&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=7be52508-97ed-4586-a1b3-0901d0355bed&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e45e0a3f-10b1-4dc6-ae61-154893b92093&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.vn%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798416128846-895680381&tw_session_start=1&twpid=tw.1798416128846.29896440371755256&txn_id=reyje&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=7be52508-97ed-4586-a1b3-0901d0355bed&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e45e0a3f-10b1-4dc6-ae61-154893b92093&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.vn%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798416128846-895680381&tw_session_start=1&twpid=tw.1798416128846.29896440371755256&txn_id=reyje&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&cv=100%261&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=c1ea3d08-fdfd-439a-ba99-a494dc5905cc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e45e0a3f-10b1-4dc6-ae61-154893b92093&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.vn%2F&tw_engaged_ms=1343&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798416128846-895680381&twpid=tw.1798416128846.29896440371755256&txn_id=reyje&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&cv=100%261&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=c1ea3d08-fdfd-439a-ba99-a494dc5905cc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e45e0a3f-10b1-4dc6-ae61-154893b92093&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.vn%2F&tw_engaged_ms=1343&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798416128846-895680381&twpid=tw.1798416128846.29896440371755256&txn_id=reyje&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    }
+  ]
+}
