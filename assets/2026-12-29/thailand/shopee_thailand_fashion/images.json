@@ -1,0 +1,76 @@
+{
+  "country": "thailand",
+  "site_name": "Shopee Thailand Fashion",
+  "site_slug": "shopee_thailand_fashion",
+  "date": "2026-12-29",
+  "ok_count": 1,
+  "failed_count": 5,
+  "images": [
+    {
+      "url": "https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/assets/1c8bdaaf45e1fd48.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2026-12-29/thailand/shopee_thailand_fashion/product_001.jpg",
+      "width": 470,
+      "height": 240,
+      "bytes": 17069,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://www.facebook.com/tr?id=905703166183408&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=2f2d5b5f-9838-47c1-8b37-d54ef6d28d98&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=04800c84-0ddf-45eb-b0db-eaeb15ec4deb&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.th%2F&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798502678568-280712939&tw_session_start=1&twpid=tw.1798502678568.602921171793333252&txn_id=rhe8r&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=2f2d5b5f-9838-47c1-8b37-d54ef6d28d98&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=04800c84-0ddf-45eb-b0db-eaeb15ec4deb&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.th%2F&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798502678568-280712939&tw_session_start=1&twpid=tw.1798502678568.602921171793333252&txn_id=rhe8r&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&cv=100%261&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=5ba56c87-f863-440e-93ae-1ec0b9515240&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=04800c84-0ddf-45eb-b0db-eaeb15ec4deb&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.th%2F&tw_engaged_ms=751&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798502678568-280712939&twpid=tw.1798502678568.602921171793333252&txn_id=rhe8r&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&cv=100%261&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=5ba56c87-f863-440e-93ae-1ec0b9515240&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=04800c84-0ddf-45eb-b0db-eaeb15ec4deb&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.th%2F&tw_engaged_ms=751&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798502678568-280712939&twpid=tw.1798502678568.602921171793333252&txn_id=rhe8r&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    }
+  ]
+}
