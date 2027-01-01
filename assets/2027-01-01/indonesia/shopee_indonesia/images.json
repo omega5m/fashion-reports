@@ -1,0 +1,76 @@
+{
+  "country": "indonesia",
+  "site_name": "Shopee Indonesia",
+  "site_slug": "shopee_indonesia",
+  "date": "2027-01-01",
+  "ok_count": 1,
+  "failed_count": 5,
+  "images": [
+    {
+      "url": "https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/assets/1c8bdaaf45e1fd48.png",
+      "status": "ok",
+      "page_label": "home",
+      "local_path": "reports/assets/2027-01-01/indonesia/shopee_indonesia/product_001.jpg",
+      "width": 470,
+      "height": 240,
+      "bytes": 17069,
+      "format": "JPEG",
+      "reason": null
+    },
+    {
+      "url": "https://www.facebook.com/tr?id=466924370133774&ev=PageView&noscript=1",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "not_image:text/plain"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=b675c584-73a1-443e-af75-f9f471a0b0ac&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7b1057ef-cc98-4ef4-84a9-8a1fdf4d6e9b&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.id%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798761799231-538148365&tw_session_start=1&twpid=tw.1798761799231.649690903864669056&txn_id=recse&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=b675c584-73a1-443e-af75-f9f471a0b0ac&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7b1057ef-cc98-4ef4-84a9-8a1fdf4d6e9b&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.id%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798761799231-538148365&tw_session_start=1&twpid=tw.1798761799231.649690903864669056&txn_id=recse&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://t.co/1/i/adsct?bci=4&cv=100%261&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=3590a639-37c9-4b29-8677-c383f5a1825b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7b1057ef-cc98-4ef4-84a9-8a1fdf4d6e9b&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.id%2F&tw_engaged_ms=1044&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798761799231-538148365&twpid=tw.1798761799231.649690903864669056&txn_id=recse&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    },
+    {
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&cv=100%261&dv=Asia%2FSeoul%26en-US%26Google%20Inc.%26MacIntel%26127%261440%26900%2614%2624%261440%26900%260%26na%261&eci=3&event=%7B%7D&event_id=3590a639-37c9-4b29-8677-c383f5a1825b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7b1057ef-cc98-4ef4-84a9-8a1fdf4d6e9b&tw_ch_fvl=Chromium%2F148.0.7778.96%2CHeadlessChrome%2F148.0.7778.96%2CNot%2FA)Brand%2F99.0.0.0&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fshopee.co.id%2F&tw_engaged_ms=1044&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798761799231-538148365&twpid=tw.1798761799231.649690903864669056&txn_id=recse&type=javascript&version=2.4.15",
+      "status": "failed",
+      "page_label": "home",
+      "local_path": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "format": null,
+      "reason": "too_small:1x1"
+    }
+  ]
+}
